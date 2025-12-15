@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frangis | Perfumería Artesanal</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">Frangis</a>
+
+        <div class="nav-links">
+            <a href="#home">Inicio</a>
+            <a href="#collection">Colección</a>
+            <a href="#about">Nosotros</a>
+            <a href="#contact">Contacto</a>
+        </div>
+
+        <button class="cart-btn">
+            🛒 <span class="cart-badge">0</span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content fade-in-up">
+            <span class="subtitle">Esencia Peruana</span>
+            <h1>El Arte del Aroma Andino</h1>
+            <p>Descubre fragancias únicas inspiradas en la riqueza natural y cultural del Perú. Elegancia, tradición y
+                misterio en cada gota.</p>
+            <a href="#collection" class="btn btn-primary">Explorar Colección</a>
+        </div>
+
+        <div class="hero-image-container fade-in">
+            <img src="images/principal.png" alt="Perfume Frangis" class="hero-img">
+        </div>
+    </header>
+
+    <!-- Collection Section -->
+    <section class="section-padding" id="collection">
+        <div class="section-header text-center">
+            <span class="section-subtitle">Nuestra Selección</span>
+            <h2>Fragancias Exclusivas</h2>
+        </div>
+
+        <!-- Populated by JS -->
+        <div class="products-grid" id="products-container">
+            <!-- Products will be inserted here -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding about" id="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Nuestra Historia</h2>
+                <p>Nacimos de la pasión por capturar los paisajes del Perú en una botella. Desde la brisa fresca del
+                    Colca hasta la profundidad mística de la Amazonía, cada perfume cuenta una historia.</p>
+                <p>Utilizamos ingredientes autóctonos y técnicas tradicionales fusionadas con la alta perfumería moderna
+                    para crear experiencias olfativas inolvidables.</p>
+                <a href="#contact" class="link-arrow">Contáctanos &rarr;</a>
+            </div>
+            <div class="about-visual">
+                <!-- Background image via CSS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Frangis</h3>
+                <p>Perfumería artesanal con alma peruana.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Enlaces</h4>
+                <ul class="social-links" style="display: block;">
+                    <!-- Overriding flex for vertical list if needed, but keeping simple -->
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#collection">Tienda</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p>Lima, Perú</p>
+                <p>contacto@frangis.pe</p>
+                <div class="social-links" style="margin-top: 1rem;">
+                    <a href="https://www.instagram.com/frangis_store/" target="_blank"
+                        rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.facebook.com/FrangisStore?locale=es_LA" target="_blank"
+                        rel="noopener noreferrer">Facebook</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Frangis Perfumería. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay"></div>
+    <aside class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+
+        <div class="cart-items">
+            <!-- Cart items populated by JS -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-amount">S/. 0.00</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-primary btn-block">Completar Pedido por WhatsApp</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
